@@ -1,15 +1,35 @@
 <!doctype html>
-<html lang="id"><head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>KuliahKu</title>
-<meta name="theme-color" content="#3949ab">
-<link rel="manifest" href="manifest.json"><link rel="icon" href="icon-192.png">
-<link rel="stylesheet" href="style.css">
-</head><body>
-<nav><h1>KuliahKu</h1>
-<button data-v="beranda">Beranda</button><button data-v="kuliah">Mata Kuliah</button>
-<button data-v="todo">To-Do</button><button data-v="catatan">Catatan</button>
-<button data-v="kalender">Kalender</button><button data-v="atur">Pengaturan</button></nav>
-<main id="main"></main>
-<script src="app.js"></script>
-</body></html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#5146c7">
+  <meta name="description" content="Ruang kerja kuliah pribadi untuk jadwal, tugas, catatan, dan kalender.">
+  <title>KuliahKu</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" href="icon-192.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav aria-label="Navigasi utama">
+    <h1>KuliahKu</h1>
+    <p class="nav-caption">STUDENT WORKSPACE</p>
+    <button data-v="beranda">Beranda</button>
+    <button data-v="kuliah">Mata Kuliah</button>
+    <button data-v="todo">To-Do</button>
+    <button data-v="catatan">Catatan</button>
+    <button data-v="kalender">Kalender</button>
+    <button data-v="atur">Pengaturan</button>
+    <div class="nav-foot">Belajar, satu langkah sekali.</div>
+  </nav>
+  <main id="main"></main>
+
+  <!-- Firebase compat SDK, dipakai oleh modul sinkronisasi tambahan. -->
+  <script src="https://www.gstatic.com/firebasejs/13.4.0/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/13.4.0/firebase-auth-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/13.4.0/firebase-firestore-compat.js"></script>
+  <script src="firebase-config.js"></script>
+  <script src="app.js"></script>
+  <script src="cloud-sync.js"></script>
+</body>
+</html>
